@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!--
+      CSP is intentionally permissive for the dev/preview phase; Tauri's own
+      CSP (tauri.conf.json) governs the packaged app. Inline styles are needed
+      by the icon-sprite + portal overlays.
+    -->
+    <title>Seppia</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
