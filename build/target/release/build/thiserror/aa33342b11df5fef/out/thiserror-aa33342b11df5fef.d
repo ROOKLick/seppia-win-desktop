@@ -1,0 +1,14 @@
+G:\Seppia-win-desktop-github\build\target\release\build\thiserror/aa33342b11df5fef\out\thiserror-aa33342b11df5fef.d: C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs G:\Seppia-win-desktop-github\build\target\release\build\thiserror/956db6801205768c\out/private.rs
+
+G:\Seppia-win-desktop-github\build\target\release\build\thiserror/aa33342b11df5fef\out\libthiserror-aa33342b11df5fef.rlib: C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs G:\Seppia-win-desktop-github\build\target\release\build\thiserror/956db6801205768c\out/private.rs
+
+G:\Seppia-win-desktop-github\build\target\release\build\thiserror/aa33342b11df5fef\out\libthiserror-aa33342b11df5fef.rmeta: C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs G:\Seppia-win-desktop-github\build\target\release\build\thiserror/956db6801205768c\out/private.rs
+
+C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\lib.rs:
+C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\aserror.rs:
+C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\display.rs:
+C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\var.rs:
+C:\Users\gudul\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\thiserror-2.0.21\src\private.rs:
+G:\Seppia-win-desktop-github\build\target\release\build\thiserror/956db6801205768c\out/private.rs:
+
+# env-dep:OUT_DIR=G:\\Seppia-win-desktop-github\\build\\target\\release\\build\\thiserror/956db6801205768c\\out

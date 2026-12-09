@@ -1,0 +1,12 @@
+[Engine]
+  Seppia - github.com/sfumato-ai/seppia
+  Strata (UI design baseline, MIT) - github.com/Niko1221/Strata
+[Downloader]
+  aria2 (GPL-2.0) - github.com/aria2/aria2
+[Desktop stack]
+  Tauri (MIT/Apache-2.0) - github.com/tauri-apps/tauri
+  React (MIT) - Vite (MIT) - NSIS (Zlib)
+[Models - Hugging Face]
+  Abliterated (SC117) - Base (unsloth) - DFlash2 (RadixArk)
+
+Project license: CC BY-NC-SA 4.0

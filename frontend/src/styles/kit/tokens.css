@@ -1,0 +1,98 @@
+/* Seppia UI — design tokens. "Cold industrial" identity: gunmetal-graphite
+   surfaces, one safety-orange accent, machine-lamp status colors, near-square
+   radii, flat hairline construction. No glass, no gradients, no violet.
+   Dark via <html data-theme="dark">; :root is the concrete light theme. */
+
+@font-face{font-family:"GT Walsheim Pro";src:url("/fonts/GTWalsheimPro-Regular.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-005F,U+0061-00A7,U+00A9-00AE,U+00B0-00B3,U+00B5-00B7,U+00B9-02C5,U+02C8-02D7,U+02DB,U+02DE-10FFFF}
+@font-face{font-family:"GT Walsheim Pro";src:url("/fonts/GTWalsheimPro-Medium.woff2") format("woff2");font-weight:500;font-display:swap;unicode-range:U+0000-005F,U+0061-00A7,U+00A9-00AE,U+00B0-00B3,U+00B5-00B7,U+00B9-02C5,U+02C8-02D7,U+02DB,U+02DE-10FFFF}
+@font-face{font-family:"GT Walsheim Pro";src:url("/fonts/GTWalsheimPro-Bold.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0000-005F,U+0061-00A7,U+00A9-00AE,U+00B0-00B3,U+00B5-00B7,U+00B9-02C5,U+02C8-02D7,U+02DB,U+02DE-10FFFF}
+@font-face{font-family:"GT Walsheim Pro";src:url("/fonts/GTWalsheimPro-Black.woff2") format("woff2");font-weight:900;font-display:swap;unicode-range:U+0000-005F,U+0061-00A7,U+00A9-00AE,U+00B0-00B3,U+00B5-00B7,U+00B9-02C5,U+02C8-02D7,U+02DB,U+02DE-10FFFF}
+
+:root{
+  /* type */
+  --st-font:"GT Walsheim Pro",system-ui,-apple-system,"Segoe UI",Roboto,"Microsoft YaHei",sans-serif;
+  --st-font-mono:"Cascadia Code",ui-monospace,"SF Mono",Consolas,"Liberation Mono",monospace;
+  --st-font-display:"Bahnschrift","DIN Alternate","Franklin Gothic Medium",var(--st-font);
+
+  /* type scale */
+  --st-fs-xs:12px;  --st-fs-sm:13px; --st-fs-md:14px; --st-fs-base:16px;
+  --st-fs-lg:18px;  --st-fs-xl:24px; --st-fs-stat:32px; --st-fs-display:40px;
+  --st-fw-regular:400; --st-fw-medium:500; --st-fw-bold:700; --st-fw-black:900;
+  --st-lh-tight:1.1; --st-lh-body:1.55;
+
+  /* spacing (4pt) */
+  --st-s-1:4px; --st-s-2:8px; --st-s-3:12px; --st-s-4:16px; --st-s-5:20px;
+  --st-s-6:24px; --st-s-8:32px; --st-s-10:40px; --st-s-12:48px; --st-s-16:64px;
+
+  /* radius — industrial: near-square everywhere */
+  --st-r-sm:2px; --st-r-md:3px; --st-r-lg:4px; --st-r-xl:5px; --st-r-pill:3px;
+
+  /* motion — mechanical, fast */
+  --st-ease:cubic-bezier(.4,0,.2,1); --st-dur:110ms;
+
+  /* color — light: concrete */
+  --st-bg:#e7e9eb;
+  --st-surface:#f5f6f7;
+  --st-surface-2:#dcdfe2;
+  --st-line:#c2c7cc;
+  --st-line-soft:#d4d8dc;
+  --st-ink:#1b1f23;
+  --st-ink-soft:#3a4148;
+  --st-ink-muted:#6d757d;
+  --st-icon:#3a4148;
+
+  --st-accent:#dd5a0b;
+  --st-accent-hover:#c74e06;
+  --st-accent-ink:#fff6ee;
+  --st-accent-tint:rgba(221,90,11,.12);
+  --st-accent-text:#b34a08;
+  --st-focus:#dd5a0b;
+
+  /* machine lamps */
+  --st-ok:#3d8b45;      --st-ok-tint:rgba(61,139,69,.14);   --st-ok-text:#2f6e36;
+  --st-info:#46687f;    --st-info-tint:rgba(70,104,127,.13); --st-info-text:#3a586c;
+  --st-warn:#b97e07;    --st-warn-tint:rgba(185,126,7,.14);  --st-warn-text:#96650a;
+  --st-danger:#c93a24;  --st-danger-tint:rgba(201,58,36,.12);--st-danger-text:#a83220;
+
+  --st-code-bg:#101315;  --st-code-ink:#d7dce0;
+
+  --st-sh-card:0 1px 2px rgba(20,23,26,.10);
+  --st-sh-bar:0 2px 6px rgba(20,23,26,.14);
+  --st-sh-pop:0 6px 18px rgba(20,23,26,.18);
+  /* overlay stack: popovers above cards, dialog popovers above those */
+  --layer-popover:70;
+  --layer-dialog-popover:120;
+  color-scheme:light;
+}
+
+/* color — dark: gunmetal */
+[data-theme="dark"]{
+  --st-bg:#131619;
+  --st-surface:#191d21;
+  --st-surface-2:#21262b;
+  --st-line:#2c3238;
+  --st-line-soft:#23282d;
+  --st-ink:#e8eaec;
+  --st-ink-soft:#b4bac1;
+  --st-ink-muted:#79818a;
+  --st-icon:#b4bac1;
+
+  --st-accent:#f97316;
+  --st-accent-hover:#fb8a3c;
+  --st-accent-ink:#1a1005;
+  --st-accent-tint:rgba(249,115,22,.14);
+  --st-accent-text:#fb923c;
+  --st-focus:#f97316;
+
+  --st-ok:#57ab5a;      --st-ok-tint:rgba(87,171,90,.15);   --st-ok-text:#7cc47f;
+  --st-info:#7fa3c0;    --st-info-tint:rgba(127,163,192,.14); --st-info-text:#9dbcd4;
+  --st-warn:#e8b424;    --st-warn-tint:rgba(232,180,36,.13);  --st-warn-text:#f0c64f;
+  --st-danger:#ef5f4c;  --st-danger-tint:rgba(239,95,76,.13); --st-danger-text:#f58a7a;
+
+  --st-code-bg:#0e1113;  --st-code-ink:#d7dce0;
+
+  --st-sh-card:0 1px 2px rgba(0,0,0,.4);
+  --st-sh-bar:0 2px 8px rgba(0,0,0,.5);
+  --st-sh-pop:0 8px 24px rgba(0,0,0,.6);
+  color-scheme:dark;
+}

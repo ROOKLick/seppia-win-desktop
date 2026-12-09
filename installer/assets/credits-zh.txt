@@ -1,0 +1,12 @@
+【引擎】
+  Seppia — github.com/sfumato-ai/seppia
+  Strata（界面设计基线，MIT）— github.com/Niko1221/Strata
+【下载】
+  aria2（GPL-2.0）— github.com/aria2/aria2
+【桌面框架】
+  Tauri（MIT/Apache-2.0）— github.com/tauri-apps/tauri
+  React（MIT）· Vite（MIT）· NSIS（Zlib）
+【模型 · Hugging Face】
+  去拒绝（SC117）· 标准（unsloth）· DFlash2（RadixArk）
+
+本项目授权：CC BY-NC-SA 4.0

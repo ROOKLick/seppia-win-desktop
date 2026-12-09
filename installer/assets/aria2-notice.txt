@@ -1,0 +1,17 @@
+aria2 1.37.0 (bundled binary)
+
+This installer distributes the official aria2 Windows 64-bit binary
+(aria2c.exe), Copyright (C) 2006 Tatsuhiro Tsujikawa and contributors.
+
+License: GNU General Public License version 2 (GPL-2.0).
+The full license text is provided in gpl-2.0.txt next to this file.
+
+Source code: https://github.com/aria2/aria2 (tag release-1.37.0)
+The corresponding source code may be obtained from the upstream
+repository at the tag matching this binary version.
+
+---
+
+本安装包随附 aria2 官方 Windows 64 位二进制（aria2c.exe），采用
+GPL-2.0 许可；许可证全文见同目录 gpl-2.0.txt，对应源码位于
+https://github.com/aria2/aria2（release-1.37.0 标签）。

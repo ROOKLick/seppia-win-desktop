@@ -1,0 +1,50 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Seppia-win-desktop",
+  "version": "0.1.0",
+  "identifier": "cn.geekkingdom.seppia.desktop",
+  "build": {
+    "frontendDist": "../frontend/dist",
+    "devUrl": "http://localhost:1420"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Seppia",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "center": true,
+        "resizable": true,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/icon.png"],
+    "category": "DeveloperTool",
+    "shortDescription": "Seppia engine desktop launcher",
+    "longDescription": "Manage the local Seppia engine: live GPU/queue monitoring, start/stop, model downloads, parameters, autostart.",
+    "licenseFile": "../LICENSE",
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese", "English"],
+        "displayLanguageSelector": false,
+        "installerIcon": "icons/icon.ico",
+        "headerImage": "../installer/assets/nsis-header.bmp",
+        "sidebarImage": "../installer/assets/nsis-sidebar.bmp",
+        "template": "../installer/seppia-installer.nsi"
+      }
+    }
+  },
+  "plugins": {}
+}
